@@ -9,7 +9,7 @@ Start with the available lessons, run the examples, and try the exercises before
 ## Course roadmap
 
 1. **The Data Scientist's Toolbox** — questions, data, workflows, environments and Git. **Started:** [Lesson 1: From a question to a data science project](01-data-scientists-toolbox/01-from-question-to-project.md).
-2. **Python Programming** — [Lesson 1: Python foundations](02-python-programming/01-python-foundations.md).
+2. **Python Programming** — [Lesson 1: Python foundations](02-python-programming/01-python-foundations.md). [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/02-python-programming/01-python-foundations.ipynb)
 3. **Getting and Cleaning Data** — loading, inspecting, cleaning and joining data. Planned.
 4. **Exploratory Data Analysis** — summaries, visualisation and patterns. Planned.
 5. **Reproducible Research** — notebooks, environments, documentation and communication. Planned.
