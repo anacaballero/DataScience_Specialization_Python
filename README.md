@@ -16,6 +16,12 @@ Open a notebook on GitHub to read its saved outputs, or use its Colab button to 
 8. **[Practical Machine Learning](08-practical-machine-learning/01-practical-machine-learning.ipynb)** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/08-practical-machine-learning/01-practical-machine-learning.ipynb)
 9. **[Developing Data Products](09-developing-data-products/01-developing-data-products.ipynb)** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/09-developing-data-products/01-developing-data-products.ipynb)
 
+## Detailed worked lessons
+
+- [Cleaning a real-world-style dataset](03-getting-and-cleaning-data/02-cleaning-practice.ipynb) · [Open in Colab](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/03-getting-and-cleaning-data/02-cleaning-practice.ipynb)
+- [Sampling, confidence intervals and hypothesis tests](06-statistical-inference/02-sampling-confidence-tests.ipynb) · [Open in Colab](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/06-statistical-inference/02-sampling-confidence-tests.ipynb)
+- [Classification: from baseline to honest evaluation](08-practical-machine-learning/02-model-evaluation.ipynb) · [Open in Colab](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/08-practical-machine-learning/02-model-evaluation.ipynb)
+
 ## Additional lessons
 
 - [From a question to a data science project](01-data-scientists-toolbox/01-from-question-to-project.md)
