@@ -1,27 +1,28 @@
 # Data Science Specialization with Python
 
-A practical, explanation-led course in data science using Python. The course is being developed one module at a time: links below indicate what is available now and what is planned.
+A practical, explanation-led course in data science using Python. Each chapter contains an introductory notebook with explanations, executed examples and exercises with suggested answers.
 
-## How to use this course
+## Course notebooks
 
-Start with the available lessons, run the examples, and try the exercises before looking at their solutions. Each lesson aims to explain the purpose of a technique, how it works, when to use it, and common mistakes.
+Open a notebook on GitHub to read its saved outputs, or use its Colab button to run and edit your own copy.
 
-## Course roadmap
+1. **[The Data Scientist's Toolbox](01-data-scientists-toolbox/01-data-scientists-toolbox.ipynb)** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/01-data-scientists-toolbox/01-data-scientists-toolbox.ipynb)
+2. **[Python Programming](02-python-programming/01-python-foundations.ipynb)** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/02-python-programming/01-python-foundations.ipynb)
+3. **[Getting and Cleaning Data](03-getting-and-cleaning-data/01-getting-and-cleaning-data.ipynb)** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/03-getting-and-cleaning-data/01-getting-and-cleaning-data.ipynb)
+4. **[Exploratory Data Analysis](04-exploratory-data-analysis/01-exploratory-analysis.ipynb)** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/04-exploratory-data-analysis/01-exploratory-analysis.ipynb)
+5. **[Reproducible Research](05-reproducible-research/01-reproducible-research.ipynb)** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/05-reproducible-research/01-reproducible-research.ipynb)
+6. **[Statistical Inference](06-statistical-inference/01-statistical-inference.ipynb)** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/06-statistical-inference/01-statistical-inference.ipynb)
+7. **[Regression Models](07-regression-models/01-regression-models.ipynb)** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/07-regression-models/01-regression-models.ipynb)
+8. **[Practical Machine Learning](08-practical-machine-learning/01-practical-machine-learning.ipynb)** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/08-practical-machine-learning/01-practical-machine-learning.ipynb)
+9. **[Developing Data Products](09-developing-data-products/01-developing-data-products.ipynb)** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/09-developing-data-products/01-developing-data-products.ipynb)
 
-1. **The Data Scientist's Toolbox** — questions, data, workflows, environments and Git. **Started:** [Lesson 1: From a question to a data science project](01-data-scientists-toolbox/01-from-question-to-project.md).
-2. **Python Programming** — [Lesson 1: Python foundations](02-python-programming/01-python-foundations.md). [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/02-python-programming/01-python-foundations.ipynb)
-3. **Getting and Cleaning Data** — loading, inspecting, cleaning and joining data. Planned.
-4. **Exploratory Data Analysis** — summaries, visualisation and patterns. Planned.
-5. **Reproducible Research** — notebooks, environments, documentation and communication. Planned.
-6. **Statistical Inference** — uncertainty, confidence intervals, tests and experimental design. Planned.
-7. **Regression Models** — linear and logistic regression, interpretation and assumptions. Planned.
-8. **Practical Machine Learning** — model evaluation, feature processing, leakage and deployment considerations. Planned.
-9. **Developing Data Products** — turning an analysis into a useful, maintainable product. Planned.
+## Additional lessons
 
-## What you need
+- [From a question to a data science project](01-data-scientists-toolbox/01-from-question-to-project.md)
+- [Python foundations: detailed lesson](02-python-programming/01-python-foundations.md)
 
-A computer on which you can run Python. The first lesson's examples use only Python's standard library. Later lessons will introduce additional packages as needed and explain how to install them.
+## How to use the notebooks
 
-## Status
+Open a Colab link and run cells in order using **Shift + Enter**. To keep your changes, select **File → Save a copy in Drive**. The first and second notebooks use the Python standard library. Other chapters use standard Colab data science packages such as pandas, NumPy, matplotlib and scikit-learn. Package versions can change; the notebooks were executed in a local Python environment and should also run in a current Colab runtime.
 
-This is a work in progress. The roadmap is not a claim that all nine modules are complete.
+These notebooks introduce each subject and are not an exhaustive treatment. Work through the examples, try the exercises, and consult the linked documentation for further detail.
