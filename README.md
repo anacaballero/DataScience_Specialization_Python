@@ -1,6 +1,6 @@
 # Data Science Specialization with Python
 
-A practical, explanation-led course in data science using Python. Each chapter contains an introductory notebook with explanations, executed examples and exercises with suggested answers.
+A practical, explanation-led course in data science using Python. Each chapter includes an introductory notebook and a worked lesson with explanations, executed examples and exercises with suggested answers.
 
 ## Course notebooks
 
@@ -16,11 +16,17 @@ Open a notebook on GitHub to read its saved outputs, or use its Colab button to 
 8. **[Practical Machine Learning](08-practical-machine-learning/01-practical-machine-learning.ipynb)** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/08-practical-machine-learning/01-practical-machine-learning.ipynb)
 9. **[Developing Data Products](09-developing-data-products/01-developing-data-products.ipynb)** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/09-developing-data-products/01-developing-data-products.ipynb)
 
-## Detailed worked lessons
+## Worked lessons
 
-- [Cleaning a real-world-style dataset](03-getting-and-cleaning-data/02-cleaning-practice.ipynb) · [Open in Colab](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/03-getting-and-cleaning-data/02-cleaning-practice.ipynb)
-- [Sampling, confidence intervals and hypothesis tests](06-statistical-inference/02-sampling-confidence-tests.ipynb) · [Open in Colab](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/06-statistical-inference/02-sampling-confidence-tests.ipynb)
-- [Classification: from baseline to honest evaluation](08-practical-machine-learning/02-model-evaluation.ipynb) · [Open in Colab](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/08-practical-machine-learning/02-model-evaluation.ipynb)
+1. [Project design](01-data-scientists-toolbox/02-project-design.ipynb) · [Open in Colab](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/01-data-scientists-toolbox/02-project-design.ipynb)
+2. [Python for data workflows](02-python-programming/02-python-data-workflows.ipynb) · [Open in Colab](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/02-python-programming/02-python-data-workflows.ipynb)
+3. [Cleaning a real-world-style dataset](03-getting-and-cleaning-data/02-cleaning-practice.ipynb) · [Open in Colab](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/03-getting-and-cleaning-data/02-cleaning-practice.ipynb)
+4. [Distributions, groups and averages](04-exploratory-data-analysis/02-eda-distributions.ipynb) · [Open in Colab](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/04-exploratory-data-analysis/02-eda-distributions.ipynb)
+5. [Reproducible workflows](05-reproducible-research/02-reproducible-workflows.ipynb) · [Open in Colab](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/05-reproducible-research/02-reproducible-workflows.ipynb)
+6. [Sampling, confidence intervals and hypothesis tests](06-statistical-inference/02-sampling-confidence-tests.ipynb) · [Open in Colab](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/06-statistical-inference/02-sampling-confidence-tests.ipynb)
+7. [Regression diagnostics](07-regression-models/02-regression-diagnostics.ipynb) · [Open in Colab](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/07-regression-models/02-regression-diagnostics.ipynb)
+8. [Classification and evaluation](08-practical-machine-learning/02-model-evaluation.ipynb) · [Open in Colab](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/08-practical-machine-learning/02-model-evaluation.ipynb)
+9. [Data product contracts](09-developing-data-products/02-product-contract.ipynb) · [Open in Colab](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/09-developing-data-products/02-product-contract.ipynb)
 
 ## Additional lessons
 
