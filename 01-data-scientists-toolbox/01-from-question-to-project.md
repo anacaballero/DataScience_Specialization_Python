@@ -1,5 +1,9 @@
 # Lesson 1 — From a question to a data science project
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/01-data-scientists-toolbox/01-data-scientists-toolbox.ipynb)
+
+[Open the executed chapter notebook](01-data-scientists-toolbox.ipynb).
+
 ## Learning objectives
 
 By the end of this lesson you should be able to:
