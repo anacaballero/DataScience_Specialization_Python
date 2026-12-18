@@ -9,7 +9,7 @@ Start with the available lessons, run the examples, and try the exercises before
 ## Course roadmap
 
 1. **The Data Scientist's Toolbox** — questions, data, workflows, environments and Git. **Started:** [Lesson 1: From a question to a data science project](01-data-scientists-toolbox/01-from-question-to-project.md).
-2. **Python Programming** — Python foundations and writing reusable code. Planned.
+2. **Python Programming** — [Lesson 1: Python foundations](02-python-programming/01-python-foundations.md).
 3. **Getting and Cleaning Data** — loading, inspecting, cleaning and joining data. Planned.
 4. **Exploratory Data Analysis** — summaries, visualisation and patterns. Planned.
 5. **Reproducible Research** — notebooks, environments, documentation and communication. Planned.
@@ -17,8 +17,6 @@ Start with the available lessons, run the examples, and try the exercises before
 7. **Regression Models** — linear and logistic regression, interpretation and assumptions. Planned.
 8. **Practical Machine Learning** — model evaluation, feature processing, leakage and deployment considerations. Planned.
 9. **Developing Data Products** — turning an analysis into a useful, maintainable product. Planned.
-
-The roadmap adapts the subject areas in the [original R course notes](https://github.com/sux13/DataScienceSpCourseNotes) to a Python-based course. The original notes were compiled by Xing Su for the Johns Hopkins University/Coursera Data Science Specialization. This repository is independently written and is not an official Johns Hopkins or Coursera course.
 
 ## What you need
 
