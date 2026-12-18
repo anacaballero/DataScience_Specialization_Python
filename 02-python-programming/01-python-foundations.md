@@ -1,5 +1,9 @@
 # Python Programming — Lesson 1: Foundations
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anacaballero/DataScience_Specialization_Python/blob/main/02-python-programming/01-python-foundations.ipynb)
+
+Open the notebook in Colab to run the examples and exercises in your browser.
+
 Python lets us express the steps of an analysis as code we can read, run and improve. In this lesson you will work with variables, common data types, collections, conditions, loops and functions using a small learning-platform example.
 
 ## What you will be able to do
